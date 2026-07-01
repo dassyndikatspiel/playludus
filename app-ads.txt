@@ -1,6 +1,1 @@
-# This file is hosted at: https://dassyndikatspiel.github.io/ludus/AppStore/app-ads.txt
-# Replace the placeholder below once Google AdMob provides your authorized sellers list.
-# Format: <ad system domain>, <publisher ID>, <relationship>, <certification ID>
-
-# Example:
-# google.com, pub-1503267572806739, DIRECT, f08c47fec0942fa0
+google.com, pub-1503267572806739, DIRECT, f08c47fec0942fa0
